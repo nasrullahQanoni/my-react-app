@@ -1,0 +1,11 @@
+
+.footer{
+    text-align: center;
+    color: white;
+    align-items: center;
+    display: flex;
+justify-content: center;
+background-color: rgb(59, 75, 65);
+height: 158px;
+margin-top: 50px;
+}

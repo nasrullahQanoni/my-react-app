@@ -1,0 +1,22 @@
+
+.Home h3{
+    font-size: 20px;
+    text-align: right;
+    margin-right: 24px;
+    padding-top: 30px;
+
+}
+
+
+.ggg{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    background-size: cover;
+}
+
+
+.Home .ggg a{
+    flex-wrap: wrap;
+    width: 23%;
+}

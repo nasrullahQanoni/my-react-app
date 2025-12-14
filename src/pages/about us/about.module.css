@@ -1,0 +1,25 @@
+.style h1{
+    
+    text-align: right;
+    padding-top: 35px;
+    padding: 40px;
+    padding-bottom: 0;
+}
+
+.style p{
+text-align: justify;
+padding: 0 40px;
+}
+
+.style img{
+width: 600px;
+height: 400px;
+text-align: center;
+justify-content: center;
+padding: 0 30%;
+}
+
+.style h3{
+    color: aqua;
+    text-align: center;
+}

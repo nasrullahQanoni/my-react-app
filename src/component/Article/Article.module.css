@@ -1,0 +1,23 @@
+.Article {
+    height: 300px;
+    box-shadow: 0 2px 5px;
+    margin-top: 40px;
+
+  
+}
+
+img{
+ width: 100%;
+ height: 200px ;
+}
+
+.Article h4{
+    font-size: large;
+    text-align: right;
+}
+
+.Article h5{
+    font-size:small;
+    text-align: right;
+}
+

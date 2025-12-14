@@ -1,0 +1,28 @@
+.header{
+    text-align: center;
+display: flex;
+justify-content: end;
+height: 60px;
+align-items: center;
+flex-direction: row-reverse;
+box-shadow: 0 5px 5px #aaa;
+}
+ul{
+   
+    display: flex;
+    list-style-type: none;
+    justify-content: end;
+   align-items: center;
+    flex-direction: row-reverse;
+   margin-left: 20px;
+   padding-right: 20px;
+}
+
+
+li{
+  margin-left: 20px;
+  padding: 15px;
+  list-style-type: none;
+}
+
+

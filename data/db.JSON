@@ -1,0 +1,80 @@
+{
+    "article":[
+            {
+                "id":1,
+                "img":"",
+                "title":"عنوان اول",
+                "time": 5,
+                "date":"1404/2/6",
+                "author":"nasrullah",
+                "content":"به تعقیب تکذیب مشرکان از رسالت پیامبر اسلام و تهدید و سرزنش ایشان. در آیات موردبحث پیامبر اسلام‘ را تسلّی بخشیده و به بیان گذرای این اقوام نابود شده جهت عبرت مشرکان مکه پرداخته است."
+            },
+            {
+                "id":2,
+                "img":"",
+                "title":"عنوان دوم",
+                "time": 14,
+                "date":"1404/2/6",
+                "author":"nasrullah",
+                "content":"Lorem ipsum dolor sit amet consectetur adipisicing elit. Optio fuga molestias voluptas explicabo ipsum omnis pariatur officiis odio, vel nulla incidunt? Iste vero et maxime culpa! Eius pariatur cupiditate minima."
+            },
+            {
+                "id":3,
+                "img":"",
+                "title":"عنوان سوم",
+                "time": 5,
+                "date":"1404/2/6",
+                "author":"nasrullah",
+                "content":"Lorem ipsum dolor sit amet consectetur adipisicing elit. Optio fuga molestias voluptas explicabo ipsum omnis pariatur officiis odio, vel nulla incidunt? Iste vero et maxime culpa! Eius pariatur cupiditate minima."
+            },
+            {
+                "id":4,
+                "img":"",
+                "title":"عنوان چهارم",
+                "time": 8,
+                "date":"1404/2/6",
+                "author":"nasrullah",
+                "content":"Lorem ipsum dolor sit amet consectetur adipisicing elit. Optio fuga molestias voluptas explicabo ipsum omnis pariatur officiis odio, vel nulla incidunt? Iste vero et maxime culpa! Eius pariatur cupiditate minima."
+            },
+            {
+                "id":5,
+                "img":"",
+                "title":"عنوان پنجم",
+                "time": 15,
+                "date":"1404/2/6",
+                "author":"nasrullah",
+                "content":"Lorem ipsum dolor sit amet consectetur adipisicing elit. Optio fuga molestias voluptas explicabo ipsum omnis pariatur officiis odio, vel nulla incidunt? Iste vero et maxime culpa! Eius pariatur cupiditate minima."
+            },
+            {
+                "id":6,
+                "img":"",
+                "title":"عنوان ششم",
+                "time": 12,
+                "date":"1404/2/6",
+                "author":"nasrullah",
+                "content":"Lorem ipsum dolor sit amet consectetur adipisicing elit. Optio fuga molestias voluptas explicabo ipsum omnis pariatur officiis odio, vel nulla incidunt? Iste vero et maxime culpa! Eius pariatur cupiditate minima."
+            },
+            {
+                "id":7,
+                "img":"",
+                "title":"عنوان هفتم",
+                "time": 3,
+                "date":"1404/2/6",
+                "author":"nasrullah",
+                "content":"Lorem ipsum dolor sit amet consectetur adipisicing elit. Optio fuga molestias voluptas explicabo ipsum omnis pariatur officiis odio, vel nulla incidunt? Iste vero et maxime culpa! Eius pariatur cupiditate minima."
+            },
+            {
+                "id":8,
+                "img":"",
+                "title":"عنوان هشتم",
+                "time": 4,
+                "date":"1404/2/6",
+                "author":"nasrullah",
+                "content":"Lorem ipsum dolor sit amet consectetur adipisicing elit. Optio fuga molestias voluptas explicabo ipsum omnis pariatur officiis odio, vel nulla incidunt? Iste vero et maxime culpa! Eius pariatur cupiditate minima."
+            }
+        ]
+    }
+
+
+
+
