@@ -4,6 +4,7 @@ import Footer from "../../component/Footer/Footer"
 import ddd from "../../component/asset/image/nas.jpg"
 import { Fragment, useEffect, useState } from "react";
 import axios from "axios";
+//
 function Articlep(){
     const [article, setArticle]  = useState(null);
 const params = useParams();
